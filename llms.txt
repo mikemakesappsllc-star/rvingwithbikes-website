@@ -1,0 +1,71 @@
+# RVing with Bikes
+
+> An iPhone, iPad and Android app that finds RV campgrounds where you can ride your bike from your campsite to a paved or hard-surfaced trail. 542 campgrounds in 44 states, each verified by a real person before it's listed (about 18% were suggested by RVers who use the app). Free to try (three campgrounds in full), then an annual or lifetime membership.
+
+- Recreational trails (rail trails, greenways), good for road, hybrid and e-bikes; not mountain bike trails.
+- Search by state, city, campground or trail name; filter by hookups, park type, trail surface and trail length.
+- Spotlight: browse the map by campground photo, with short tags for what stands out.
+- Photos, reviews and community notes; saved lists with private notes; directions in Apple Maps, Google Maps or Waze; works offline.
+- Rated 4.7 on the App Store.
+- App Store: https://apps.apple.com/app/id6755791933
+- Google Play: https://play.google.com/store/apps/details?id=com.rvingwithbikes.app
+- Contact: contact@RVingwithBikes.com
+
+## Campgrounds by state
+
+- [Alabama](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/alabama/): 10 campgrounds
+- [Arizona](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/arizona/): 12 campgrounds
+- [Arkansas](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/arkansas/): 5 campgrounds
+- [California](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/california/): 30 campgrounds
+- [Colorado](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/colorado/): 19 campgrounds
+- [Delaware](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/delaware/): 4 campgrounds
+- [Florida](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/florida/): 50 campgrounds
+- [Georgia](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/georgia/): 4 campgrounds
+- [Idaho](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/idaho/): 10 campgrounds
+- [Illinois](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/illinois/): 21 campgrounds
+- [Indiana](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/indiana/): 12 campgrounds
+- [Iowa](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/iowa/): 38 campgrounds
+- [Kansas](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/kansas/): 5 campgrounds
+- [Kentucky](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/kentucky/): 3 campgrounds
+- [Louisiana](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/louisiana/): 3 campgrounds
+- [Maine](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/maine/): 4 campgrounds
+- [Maryland](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/maryland/): 2 campgrounds
+- [Massachusetts](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/massachusetts/): 6 campgrounds
+- [Michigan](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/michigan/): 38 campgrounds
+- [Minnesota](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/minnesota/): 47 campgrounds
+- [Mississippi](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/mississippi/): 5 campgrounds
+- [Missouri](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/missouri/): 19 campgrounds
+- [Montana](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/montana/): 1 campground
+- [Nebraska](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/nebraska/): 14 campgrounds
+- [Nevada](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/nevada/): 2 campgrounds
+- [New Hampshire](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/new-hampshire/): 2 campgrounds
+- [New Jersey](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/new-jersey/): 1 campground
+- [New York](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/new-york/): 13 campgrounds
+- [North Carolina](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/north-carolina/): 4 campgrounds
+- [Ohio](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/ohio/): 14 campgrounds
+- [Oklahoma](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/oklahoma/): 9 campgrounds
+- [Oregon](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/oregon/): 13 campgrounds
+- [Pennsylvania](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/pennsylvania/): 14 campgrounds
+- [South Carolina](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/south-carolina/): 4 campgrounds
+- [South Dakota](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/south-dakota/): 20 campgrounds
+- [Tennessee](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/tennessee/): 9 campgrounds
+- [Texas](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/texas/): 12 campgrounds
+- [Utah](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/utah/): 13 campgrounds
+- [Vermont](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/vermont/): 3 campgrounds
+- [Virginia](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/virginia/): 7 campgrounds
+- [Washington](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/washington/): 17 campgrounds
+- [West Virginia](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/west-virginia/): 5 campgrounds
+- [Wisconsin](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/wisconsin/): 17 campgrounds
+- [Wyoming](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/states/wyoming/): 1 campground
+
+## Trails
+
+- [All 277 trails by state](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/trails/)
+
+## Guides
+
+- [Full-hookup RV campgrounds on paved bike trails](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/guides/full-hookup-campgrounds-on-bike-trails/): 347 campgrounds
+- [RV campgrounds with 50+ miles of trail to ride](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/guides/campgrounds-on-long-bike-trails/): 110 campgrounds
+- [State park campgrounds next to paved bike trails](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/guides/state-park-campgrounds-near-bike-trails/): 157 campgrounds
+- [Where to RV and ride a bike in winter](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/guides/winter-rv-bike-trips/): 132 campgrounds
+- [RV camping with e-bikes: campgrounds on paved trails](https://mikemakesappsllc-star.github.io/rvingwithbikes-website/guides/rv-camping-with-e-bikes/): 356 campgrounds
