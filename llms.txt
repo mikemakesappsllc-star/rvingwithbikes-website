@@ -1,0 +1,71 @@
+# RVing with Bikes
+
+> An iPhone, iPad and Android app that finds RV campgrounds where you can ride your bike from your campsite to a paved or hard-surfaced trail. 546 campgrounds in 44 states, each verified by a real person before it's listed (about 18% were suggested by RVers who use the app). Free to try (three campgrounds in full), then an annual or lifetime membership.
+
+- Recreational trails (rail trails, greenways), good for road, hybrid and e-bikes; not mountain bike trails.
+- Search by state, city, campground or trail name; filter by hookups, park type, trail surface and trail length.
+- Spotlight: browse the map by campground photo, with short tags for what stands out.
+- Photos, reviews and community notes; saved lists with private notes; directions in Apple Maps, Google Maps or Waze; works offline.
+- Rated 4.7 on the App Store.
+- App Store: https://apps.apple.com/app/id6755791933
+- Google Play: https://play.google.com/store/apps/details?id=com.rvingwithbikes.app
+- Contact: contact@RVingwithBikes.com
+
+## Campgrounds by state
+
+- [Alabama](https://rvingwithbikes.com/states/alabama/): 10 campgrounds
+- [Arizona](https://rvingwithbikes.com/states/arizona/): 12 campgrounds
+- [Arkansas](https://rvingwithbikes.com/states/arkansas/): 5 campgrounds
+- [California](https://rvingwithbikes.com/states/california/): 30 campgrounds
+- [Colorado](https://rvingwithbikes.com/states/colorado/): 19 campgrounds
+- [Delaware](https://rvingwithbikes.com/states/delaware/): 4 campgrounds
+- [Florida](https://rvingwithbikes.com/states/florida/): 51 campgrounds
+- [Georgia](https://rvingwithbikes.com/states/georgia/): 4 campgrounds
+- [Idaho](https://rvingwithbikes.com/states/idaho/): 10 campgrounds
+- [Illinois](https://rvingwithbikes.com/states/illinois/): 21 campgrounds
+- [Indiana](https://rvingwithbikes.com/states/indiana/): 12 campgrounds
+- [Iowa](https://rvingwithbikes.com/states/iowa/): 38 campgrounds
+- [Kansas](https://rvingwithbikes.com/states/kansas/): 5 campgrounds
+- [Kentucky](https://rvingwithbikes.com/states/kentucky/): 3 campgrounds
+- [Louisiana](https://rvingwithbikes.com/states/louisiana/): 3 campgrounds
+- [Maine](https://rvingwithbikes.com/states/maine/): 4 campgrounds
+- [Maryland](https://rvingwithbikes.com/states/maryland/): 2 campgrounds
+- [Massachusetts](https://rvingwithbikes.com/states/massachusetts/): 6 campgrounds
+- [Michigan](https://rvingwithbikes.com/states/michigan/): 39 campgrounds
+- [Minnesota](https://rvingwithbikes.com/states/minnesota/): 47 campgrounds
+- [Mississippi](https://rvingwithbikes.com/states/mississippi/): 5 campgrounds
+- [Missouri](https://rvingwithbikes.com/states/missouri/): 21 campgrounds
+- [Montana](https://rvingwithbikes.com/states/montana/): 1 campground
+- [Nebraska](https://rvingwithbikes.com/states/nebraska/): 14 campgrounds
+- [Nevada](https://rvingwithbikes.com/states/nevada/): 2 campgrounds
+- [New Hampshire](https://rvingwithbikes.com/states/new-hampshire/): 2 campgrounds
+- [New Jersey](https://rvingwithbikes.com/states/new-jersey/): 1 campground
+- [New York](https://rvingwithbikes.com/states/new-york/): 13 campgrounds
+- [North Carolina](https://rvingwithbikes.com/states/north-carolina/): 4 campgrounds
+- [Ohio](https://rvingwithbikes.com/states/ohio/): 14 campgrounds
+- [Oklahoma](https://rvingwithbikes.com/states/oklahoma/): 9 campgrounds
+- [Oregon](https://rvingwithbikes.com/states/oregon/): 13 campgrounds
+- [Pennsylvania](https://rvingwithbikes.com/states/pennsylvania/): 14 campgrounds
+- [South Carolina](https://rvingwithbikes.com/states/south-carolina/): 4 campgrounds
+- [South Dakota](https://rvingwithbikes.com/states/south-dakota/): 20 campgrounds
+- [Tennessee](https://rvingwithbikes.com/states/tennessee/): 9 campgrounds
+- [Texas](https://rvingwithbikes.com/states/texas/): 12 campgrounds
+- [Utah](https://rvingwithbikes.com/states/utah/): 13 campgrounds
+- [Vermont](https://rvingwithbikes.com/states/vermont/): 3 campgrounds
+- [Virginia](https://rvingwithbikes.com/states/virginia/): 7 campgrounds
+- [Washington](https://rvingwithbikes.com/states/washington/): 17 campgrounds
+- [West Virginia](https://rvingwithbikes.com/states/west-virginia/): 5 campgrounds
+- [Wisconsin](https://rvingwithbikes.com/states/wisconsin/): 17 campgrounds
+- [Wyoming](https://rvingwithbikes.com/states/wyoming/): 1 campground
+
+## Trails
+
+- [All 278 trails by state](https://rvingwithbikes.com/trails/)
+
+## Guides
+
+- [Full-hookup RV campgrounds on paved bike trails](https://rvingwithbikes.com/guides/full-hookup-campgrounds-on-bike-trails/): 350 campgrounds
+- [RV campgrounds with 50+ miles of trail to ride](https://rvingwithbikes.com/guides/campgrounds-on-long-bike-trails/): 112 campgrounds
+- [State park campgrounds next to paved bike trails](https://rvingwithbikes.com/guides/state-park-campgrounds-near-bike-trails/): 157 campgrounds
+- [Where to RV and ride a bike in winter](https://rvingwithbikes.com/guides/winter-rv-bike-trips/): 133 campgrounds
+- [RV camping with bikes: campgrounds on paved trails](https://rvingwithbikes.com/guides/rv-camping-with-bikes/): 358 campgrounds
